@@ -1,5 +1,5 @@
 # Tasks and Features Management
-- All tasks and features will be documented in our [Trello Board](https://trello.com/teamfinder3)
+- All tasks and features will be documented in our [Trello Board](https://trello.com/b/kCR4CBsM/lost-and-foundit)
 - Daily stand-ups will consist of creating new tasks and removing completed tasks
 
 # Branches
